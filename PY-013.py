@@ -1,7 +1,7 @@
-#Convert kilometres into miles.
+#Convert kilometers into miles.
 
-far=int(input("Enter the kilometre: "))
+far=int(input("Enter the kilometer: "))
 
 mile= far*0.621371
 
-print(f"kilometre to mile value: {mile}mi")
+print(f"kilometer to mile value: {mile}mi")
