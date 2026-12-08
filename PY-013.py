@@ -1,6 +1,6 @@
 #Convert kilometers into miles.
 
-far=int(input("Enter the kilometer: "))
+far=int(input("Enter the kilometer(km): "))
 
 mile= far*0.621371
 
